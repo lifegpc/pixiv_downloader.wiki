@@ -1,6 +1,6 @@
 <details>
 <summary>Settings</summary>
 
-[Settings: cookies](Settings:-cookies)
+[Settings: cookies](/lifegpc/pixiv_downloader/wiki/Settings:-cookies)
 
 </details>
