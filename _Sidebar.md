@@ -1,3 +1,4 @@
+[Home](/lifegpc/pixiv_downloader/wiki)
 <details>
 <summary>Settings</summary>
 
