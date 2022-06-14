@@ -2,6 +2,7 @@
 <details>
 <summary>Settings</summary>
 
-[cookies](/lifegpc/pixiv_downloader/wiki/Settings:-cookies)
+* [cookies](/lifegpc/pixiv_downloader/wiki/Settings:-cookies)
+* [language](/lifegpc/pixiv_downloader/wiki/Settings:-language)
 
 </details>
