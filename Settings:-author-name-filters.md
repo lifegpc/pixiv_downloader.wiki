@@ -18,7 +18,7 @@ Rule types:
 
 Once a rule have effected, the other rules after this rule will be ignored.
 
-|Origin author name|Filtered author name|
+|Original author name|Filtered author name|
 |:----------------:|:------------------:|
 |moco🌸お仕事募集中|moco|
 |mocoお仕事募集中🌸|mocoお仕事募集中|
