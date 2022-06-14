@@ -13,7 +13,7 @@ A list of filters to filter author's name.
 ```
 `"@"` are same as `{ "type": "simple", "rule": "@" }`.  
 Rule types:
-1. simple: In this mode, all character after the rightmost match of the pattern will be removed. (Only once)
+1. simple: In this mode, all character after the rightmost match of the pattern will be removed. (Only applied once and the rule pattern also be removed.)
 2. regex: All matched pattern will be removed.
 
 Once a rule have effected, the other rules after this rule will be ignored.
